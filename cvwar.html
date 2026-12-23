@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Mahasiswa Bisnis Digital Universitas Yatsi Madani</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <!-- Google Fonts: Inter -->
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f4f6f9;
+      color: #2c3e50;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .cv-container {
+      max-width: 850px;
+      margin: 40px auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+      padding: 45px 50px;
+    }
+
+    .section-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #0d6efd;
+      border-bottom: 2px solid #e9ecef;
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+    }
+
+    .skill-badge {
+      background-color: #f0f4ff;
+      color: #0d6efd;
+      border: 1px solid #d6e4ff;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      display: inline-block;
+      margin: 0 6px 8px 0;
+    }
+
+    .contact-item {
+      font-size: 0.88rem;
+      color: #555;
+      text-decoration: none;
+    }
+
+    .contact-item:hover {
+      color: #0d6efd;
+    }
+
+    /* Pengaturan khusus saat dicetak atau disimpan ke PDF */
+    @media print {
+      body {
+        background-color: #ffffff;
+        font-size: 0.9rem;
+      }
+      .cv-container {
+        margin: 0;
+        padding: 15px 20px;
+        box-shadow: none;
+        max-width: 100%;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Tombol Cetak / Simpan PDF (Hilang saat dicetak) -->
+  <div class="container text-center mt-4 no-print">
+    <button onclick="window.print()" class="btn btn-primary btn-sm px-4 py-2 rounded-pill shadow-sm">
+      <i class="bi bi-printer me-2"></i>Simpan sebagai PDF / Cetak CV
+    </button>
+  </div>
+
+  <!-- Halaman Utama CV -->
+  <div class="cv-container">
+    
+    <!-- Header -->
+    <header class="border-bottom pb-4 mb-4">
+      <div class="row align-items-center">
+        <div class="col-md-8">
+          <h1 class="fw-bold mb-1 text-dark" style="font-size: 1.9rem;">[NAMA LENGKAP ANDA]</h1>
+          <p class="text-primary fw-semibold mb-2">Mahasiswa S1 Bisnis Digital | Web & Database Enthusiast</p>
+        </div>
+        <div class="col-md-4 text-md-end text-muted small">
+          <div><i class="bi bi-geo-alt-fill text-primary me-1"></i> Kota Tangerang, Banten</div>
+          <div><i class="bi bi-whatsapp text-primary me-1"></i> [08xx-xxxx-xxxx]</div>
+        </div>
+      </div>
+      <div class="d-flex flex-wrap gap-3 mt-2 pt-1">
+        <a href="mailto:email@anda.com" class="contact-item">
+          <i class="bi bi-envelope-fill text-primary me-1"></i> [email.anda@gmail.com]
+        </a>
+        <a href="#" class="contact-item">
+          <i class="bi bi-linkedin text-primary me-1"></i> https://linkedin.com[username]
+        </a>
+        <a href="#" class="contact-item">
+          <i class="bi bi-github text-primary me-1"></i> https://github.com[username]
+        </a>
+      </div>
+    </header>
+
+    <!-- Tentang Saya -->
+    <section class="mb-4">
+      <h2 class="section-title">Tentang Saya</h2>
+      <p class="text-secondary mb-0">
+        Mahasiswa S1 Bisnis Digital di <strong>Universitas Yatsi Madani</strong> dengan ketertarikan kuat pada pengembangan bisnis berbasis teknologi dan transformasi digital. Memiliki pemahaman dasar mengenai pengembangan aplikasi web, pengelolaan <em>database</em>, serta analisis proses bisnis yang diasah melalui proyek studi kasus perkuliahan. Mampu menjembatani kebutuhan bisnis dengan solusi teknis, terbiasa bekerja kolaboratif dalam tim, dan siap berkontribusi untuk mendukung efisiensi operasional perusahaan.
+      </p>
+    </section>
+
+    <!-- Pendidikan -->
+    <section class="mb-4">
+      <h2 class="section-title">Pendidikan</h2>
+      <div class="d-flex justify-content-between align-items-start flex-wrap">
+        <div>
+          <h5 class="fw-bold mb-0 text-dark fs-6">Universitas Yatsi Madani</h5>
+          <p class="mb-1 text-secondary">S1 Bisnis Digital — Kota Tangerang, Banten</p>
+        </div>
+        <span class="badge bg-light text-dark border px-3 py-2">2023 – Sekarang</span>
+      </div>
+      <ul class="mt-2 mb-0 text-secondary ps-3">
+        <li><strong>IPK:</strong> [3.75 / 4.00] <em>(Opsional, cantumkan jika di atas 3.00)</em></li>
+        <li><strong>Mata Kuliah Relevan:</strong> Sistem Informasi Manajemen, Dasar Pemrograman Web, Manajemen Basis Data (Database), E-Commerce, Analisis Proses Bisnis, Pemasaran Digital.</li>
+      </ul>
+    </section>
+
+    <!-- Proyek Akademik & Studi Kasus -->
+    <section class="mb-4">
+      <h2 class="section-title">Proyek Akademik & Studi Kasus</h2>
+      
+      <!-- Proyek 1 -->
+      <div class="mb-3">
+        <div class="d-flex justify-content-between align-items-start flex-wrap">
+          <div>
+            <h5 class="fw-bold mb-0 text-dark fs-6">Analisis Efisiensi Sistem Informasi Manajemen (Studi Kasus UMKM)</h5>
+            <p class="text-muted small mb-1">Peran: Analis Sistem & Peneliti | Proyek Mata Kuliah</p>
+          </div>
+          <span class="text-muted small">[Bulan, Tahun]</span>
+        </div>
+        <ul class="mb-0 text-secondary ps-3">
+          <li>Melakukan observasi dan menyusun kuesioner wawancara untuk membandingkan efisiensi operasional usaha sebelum dan sesudah penerapan sistem digital.</li>
+          <li>Mengidentifikasi kendala alur kerja manual dan merumuskan rekomendasi pemanfaatan teknologi untuk mempercepat pencatatan transaksi.</li>
+        </ul>
+      </div>
+
+      <!-- Proyek 2 -->
+      <div>
+        <div class="d-flex justify-content-between align-items-start flex-wrap">
+          <div>
+            <h5 class="fw-bold mb-0 text-dark fs-6">Perancangan Prototipe Aplikasi Web & Database [Nama Proyek]</h5>
+            <p class="text-muted small mb-1">Peran: Perancang Sistem / Pengembang Web Dasar | Proyek Perkuliahan</p>
+          </div>
+          <span class="text-muted small">[Bulan, Tahun]</span>
+        </div>
+        <ul class="mb-0 text-secondary ps-3">
+          <li>Merancang struktur tabel dan relasi <em>database</em> sederhana menggunakan MySQL untuk menyimpan data produk, pelanggan, dan transaksi.</li>
+          <li>Membangun antarmuka halaman web dasar menggunakan HTML, CSS, dan JavaScript yang terhubung dengan alur input data.</li>
+          <li>Melakukan pengujian fungsionalitas dasar (<em>testing</em>) untuk memastikan alur penyimpanan dan penampilan data berjalan sesuai kebutuhan pengguna.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Pengalaman Organisasi -->
+    <section class="mb-4">
+      <h2 class="section-title">Pengalaman Organisasi & Kepanitiaan</h2>
+      <div class="d-flex justify-content-between align-items-start flex-wrap">
+        <div>
+          <h5 class="fw-bold mb-0 text-dark fs-6">[Nama Himpunan Mahasiswa / UKM / Kepanitiaan]</h5>
+          <p class="text-muted small mb-1">[Jabatan, misal: Anggota Divisi Publikasi & Dokumentasi] — Universitas Yatsi Madani</p>
+        </div>
+        <span class="text-muted small">[Tahun]</span>
+      </div>
+      <ul class="mb-0 text-secondary ps-3">
+        <li>Berkoordinasi dengan anggota tim untuk mempersiapkan dan menjalankan kegiatan kampus sesuai jadwal.</li>
+        <li>Mengelola pendataan peserta menggunakan Google Forms dan Google Sheets secara rapi dan akurat.</li>
+      </ul>
+    </section>
+
+    <!-- Keahlian (Skills) -->
+    <section class="mb-4">
+      <h2 class="section-title">Keahlian (Skills)</h2>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <p class="fw-semibold mb-2 text-dark small">Teknis & Database</p>
+          <div>
+            <span class="skill-badge">HTML5 & CSS3</span>
+            <span class="skill-badge">JavaScript Dasar</span>
+            <span class="skill-badge">MySQL / SQL Dasar</span>
+            <span class="skill-badge">Struktur Tabel & CRUD</span>
+            <span class="skill-badge">Flowchart & Wireframe</span>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <p class="fw-semibold mb-2 text-dark small">Bisnis & Produktivitas</p>
+          <div>
+            <span class="skill-badge">Analisis Proses Bisnis</span>
+            <span class="skill-badge">Sistem Informasi Manajemen</span>
+            <span class="skill-badge">Microsoft Excel & Office</span>
+            <span class="skill-badge">Google Workspace</span>
+            <span class="skill-badge">Canva</span>
+          </div>
+        </div>
+      </div>
+      <div class="mt-2 pt-1 text-secondary small">
+        <strong>Soft Skills & Bahasa:</strong> Pemecahan masalah, berpikir analitis, komunikasi bisnis, kerja sama tim | Bahasa Indonesia (Aktif), Bahasa Inggris (Dasar / Membaca dokumentasi teknis).
+      </div>
+    </section>
+
+    <!-- Sertifikasi (Opsional) -->
+    <section>
+      <h2 class="section-title">Sertifikasi & Pelatihan</h2>
+      <ul class="mb-0 text-secondary ps-3">
+        <li><strong>[Nama Pelatihan / Webinar Teknologi atau Bisnis Digital]</strong> – [Nama Penyelenggara] ([Tahun])</li>
+        <li><strong>[Nama Sertifikasi Dasar Web / Database]</strong> – [Nama Penyelenggara] ([Tahun])</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://jsdelivr.net"></script>
+</body>
+</html>
